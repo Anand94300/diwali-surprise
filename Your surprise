@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>HAPPY CHOTI DIWALI 🪔</title>
+  <meta charset="utf-8">
+  <style>
+    body {
+      background-color: #111;
+      color: #FFD700;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-size: 48px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  HAPPY CHOTI DIWALI 🪔
+</body>
+</html>
